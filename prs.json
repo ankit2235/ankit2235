@@ -1,0 +1,64 @@
+{
+  "author": "ankit2235",
+  "repos": [
+    { "name": "docling-project/docling" },
+    {
+      "name": "google/adk-python",
+      "label": "Agent Development Kit",
+      "note": "Google does not merge PRs on GitHub. It copies accepted changes into its own codebase with a tool called Copybara and then closes the PR."
+    },
+    { "name": "microsoft/agent-framework" },
+    { "name": "HKUDS/LightRAG" },
+    { "name": "OpenHands/OpenHands" }
+  ],
+  "overrides": {
+    "docling-project/docling#4448": {
+      "description": "Make the cache key for pipeline settings the same in every run",
+      "closed_reason": "maintainers decided it was not needed, because the cache lives only inside one process"
+    },
+    "docling-project/docling#4487": { "description": "Keep the indentation of the first line in Markdown code blocks" },
+    "docling-project/docling#4502": { "description": "Keep the indentation of the first line in LaTeX code blocks" },
+    "docling-project/docling#4505": { "description": "Keep the Cc recipients when converting e-mails" },
+    "docling-project/docling#4508": { "description": "Make `--to text` in the CLI write real plain text" },
+    "docling-project/docling#4543": { "description": "Remove empty lines at the start of Markdown code blocks" },
+    "docling-project/docling#4544": { "description": "Stop LaTeX `minted` settings from showing up as code" },
+    "docling-project/docling#4582": { "description": "Fix the docs examples so they save plain text correctly" },
+    "docling-project/docling#4587": { "description": "Split Word paragraphs at page and column breaks" },
+    "docling-project/docling#4647": { "description": "Mark hidden PowerPoint slides as hidden in the output" },
+    "docling-project/docling#4767": { "description": "Mark hidden slides in ODP files (LibreOffice Impress) as hidden" },
+    "docling-project/docling#4860": { "description": "Mark hidden sections in ODT files (LibreOffice Writer) as hidden" },
+    "docling-project/docling#4871": { "description": "Let users convert only some slides of a Keynote file" },
+    "docling-project/docling#5026": { "description": "Skip hidden macOS system files inside ZIP uploads" },
+    "docling-project/docling#5349": { "description": "Extract the pictures in a PDF with every PDF parser" },
+    "docling-project/docling#5877": { "description": "Recognize e-mail files that have no file extension" },
+    "docling-project/docling#6099": { "description": "Add support for SubRip (`.srt`) subtitle files" },
+
+    "google/adk-python#7461": {
+      "description": "Make logging tests pass in any order",
+      "closed_reason": "the same fix landed on `main` first"
+    },
+    "google/adk-python#7463": { "description": "Stop `to_a2a` from changing the app's log level" },
+    "google/adk-python#7481": { "description": "Return a \"not found\" error when an eval set does not exist" },
+    "google/adk-python#7495": { "description": "Show the error type in telemetry when a step fails" },
+    "google/adk-python#7525": {
+      "description": "Fix how workflow graphs are saved as JSON",
+      "closed_reason": "the same fix landed on `main` first"
+    },
+    "google/adk-python#7599": { "description": "Store files with no session at the user level" },
+    "google/adk-python#7809": { "description": "Hide pre-filled tool arguments from the AI model" },
+    "google/adk-python#8672": {
+      "description": "Fix a file-naming problem in in-memory artifact storage",
+      "closed_reason": "Google was already making the same security fix internally"
+    },
+    "google/adk-python#8773": { "description": "Explain the timing breakdown in eval reports and update outdated docs" },
+    "google/adk-python#8774": { "description": "Let users control how many examples are fetched and how close they must match" },
+
+    "microsoft/agent-framework#8987": { "description": "Ollama: don't send tools when tool use is turned off" },
+    "microsoft/agent-framework#9144": { "description": "Ollama and Gemini: close the connection when a stream ends early" },
+
+    "HKUDS/LightRAG#4126": { "description": "Web UI: stop one test from breaking the tests after it" },
+    "HKUDS/LightRAG#4127": { "description": "Web UI: move the theme setup into its own file" },
+
+    "OpenHands/OpenHands#12596": { "description": "Replace outdated `libtmux` calls with the current ones" }
+  }
+}
