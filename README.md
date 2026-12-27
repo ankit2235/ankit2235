@@ -6,7 +6,7 @@
 
 Software developer in Pune · Open source contributor to GenAI and developer-tool projects
 
-[![LinkedIn](assets/badges/linkedin.svg)](https://in.linkedin.com/in/ankit-kumar-7407271b2) ![Profile views](https://komarev.com/ghpvc/?username=ankit2235&label=Profile%20views&color=2a150b&style=for-the-badge&abbreviated=true)
+[![LinkedIn](assets/badges/linkedin.svg)](https://in.linkedin.com/in/ankit-kumar-7407271b2)
 
 ### Tech stack
 
