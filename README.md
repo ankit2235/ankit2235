@@ -6,21 +6,21 @@
 
 Software developer in Pune · Open source contributor to GenAI and developer-tool projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankit%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/ankit-kumar-7407271b2) ![Profile views](https://komarev.com/ghpvc/?username=ankit2235&label=Profile%20views&color=2a150b&style=for-the-badge&abbreviated=true)
+[![LinkedIn](assets/badges/linkedin.svg)](https://in.linkedin.com/in/ankit-kumar-7407271b2) ![Profile views](https://komarev.com/ghpvc/?username=ankit2235&label=Profile%20views&color=2a150b&style=for-the-badge&abbreviated=true)
 
 ### Tech stack
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Python-2a150b?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-2a150b?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/SQL-2a150b?style=for-the-badge" alt="SQL"> <img src="https://img.shields.io/badge/Shell-2a150b?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell">
+<img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/c.svg" alt="C++"> <img src="assets/badges/sql.svg" alt="SQL"> <img src="assets/badges/shell.svg" alt="Shell">
 
 **GenAI & AI frameworks**
 
-<img src="https://img.shields.io/badge/LangChain-2a150b?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-2a150b?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/RAG-2a150b?style=for-the-badge" alt="RAG"> <img src="https://img.shields.io/badge/Hybrid%20Search%20%28Vector%20%2B%20BM25%29-2a150b?style=for-the-badge" alt="Hybrid Search (Vector + BM25)"> <img src="https://img.shields.io/badge/Chroma-2a150b?style=for-the-badge" alt="Chroma"> <img src="https://img.shields.io/badge/MCP-2a150b?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"> <img src="https://img.shields.io/badge/Google%20ADK-2a150b?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK"> <img src="assets/badges/docling.svg" alt="Docling">
+<img src="assets/badges/langchain.svg" alt="LangChain"> <img src="assets/badges/langgraph.svg" alt="LangGraph"> <img src="assets/badges/rag.svg" alt="RAG"> <img src="assets/badges/hybrid-search-vector-bm25.svg" alt="Hybrid Search (Vector + BM25)"> <img src="assets/badges/chroma.svg" alt="Chroma"> <img src="assets/badges/mcp.svg" alt="MCP"> <img src="assets/badges/google-adk.svg" alt="Google ADK"> <img src="assets/badges/docling.svg" alt="Docling">
 
 **Cloud & tools**
 
-<img src="https://img.shields.io/badge/Google%20Cloud%20%28GCP%29-2a150b?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud (GCP)"> <img src="https://img.shields.io/badge/Oracle%20Database-2a150b?style=for-the-badge" alt="Oracle Database"> <img src="https://img.shields.io/badge/Git-2a150b?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Linux-2a150b?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/pytest-2a150b?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
+<img src="assets/badges/google-cloud-gcp.svg" alt="Google Cloud (GCP)"> <img src="assets/badges/oracle-database.svg" alt="Oracle Database"> <img src="assets/badges/git.svg" alt="Git"> <img src="assets/badges/linux.svg" alt="Linux"> <img src="assets/badges/pytest.svg" alt="pytest">
 
 ---
 
