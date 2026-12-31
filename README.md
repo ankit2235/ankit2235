@@ -27,7 +27,7 @@ Software developer in Pune · Open source contributor to GenAI and developer-too
 <!-- PRS:START -->
 ### Open source contributions
 
-**32 pull requests:** 23 merged · 5 open · 4 closed without merging
+**33 pull requests:** 23 merged · 6 open · 4 closed without merging
 
 #### [docling-project/docling](https://github.com/docling-project/docling)
 
@@ -50,6 +50,7 @@ Software developer in Pune · Open source contributor to GenAI and developer-too
 | [#5349](https://github.com/docling-project/docling/pull/5349) | Extract the pictures in a PDF with every PDF parser | 🟡 Open: waiting for review |
 | [#5877](https://github.com/docling-project/docling/pull/5877) | Recognize e-mail files that have no file extension | 🟡 Open: waiting for review |
 | [#6099](https://github.com/docling-project/docling/pull/6099) | Add support for SubRip (`.srt`) subtitle files | 🟡 Open: waiting for review |
+| [#6482](https://github.com/docling-project/docling/pull/6482) | Stop --output-file from overwriting results from a ZIP input | 🟡 Open: waiting for review |
 
 #### [google/adk-python](https://github.com/google/adk-python) (Agent Development Kit)
 
